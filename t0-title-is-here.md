@@ -1,21 +1,21 @@
 Welcome to the t0 wiki!
 
-# Section1
-statement of section1(下面用空一行來換行)
+# 段落 paragraphs
+段落1 of section1, blah blah blah.... (這裡用空一行來換段落)
 
-this is a book
+段落2 of section1, hahahaa....
 abcd  sjkdlkjdsg lkjdkg
 
-# Section2
-statement of section2(下面用兩個spaces來換行)  
+# 段落內換行 breaks
+statement of section2(這裡用兩個spaces來換行)  
 sdkjgsdg
 
-# Section3
-statement of section3(只有Enter)
-dskgj(只有Enter)
-dslkjgjskdg(只有Enter)
+# Enter 不會換行
+statement of section3(這裡只有Enter)
+dskgj(這裡只有Enter)
+dslkjgjskdg(這裡只有Enter)
 
-# Section4
+# Embedded code
 Put some code here
 
 ```
@@ -32,19 +32,40 @@ cd flingd-coffee; npm install
 ./bin/flingd
 ```
 
-# Section5: insert image
+# Insert images & links
 
 Here is the image
 
 ![alt text is here](http://mykampung.sinchew.com.my/files/preview/455x310.2015.03.23.SC20150323SMZ22_SMZSMZ22_003.jpg)
 
-# Section6: insert link
-
 Here is the link
 
 [link is here](http://mykampung.sinchew.com.my/files/preview/455x310.2015.03.23.SC20150323SMZ22_SMZSMZ22_003.jpg)
 
+# Ordered & Unordered List
+
+Ordered List: 在前面加上任意數字
+
+1. item1  
+1. item2  
+1. item3  
+
+Unordered List: 在前面加上 * + 空格 符號
+* itemA
+* itemB
+* itemC
+
+# Blockquotes: 在前面加上">"符號
+
+>This is a book. That is a dog. What can I do? I love you!
+
+# Horizontal Rules: 使用三個"*"符號
+
+abd
+***
+def
+
 
 # References
-baahblah...
+https://help.github.com/articles/about-github-wikis/
 
